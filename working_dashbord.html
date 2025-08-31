@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advertisement Website</title>
+    <img src="rde.jpg" width="100" height="100" style=" border-radius: 50%;">
+    <link rel="stylesheet" href="styles.css"> <!-- Link to your CSS file -->
+    <style>
+        /* Basic CSS for demonstration */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0b5e6d;
+        }
+        header {
+            background-color: #3d33c7;
+            color: #1d030d;
+            padding: 15px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .banner {
+            background-image: url('banner.jpg'); /* Add your banner image */
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+        .banner h2 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .featured-ads {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 20px;
+        }
+        .ad {
+            background-color: #742d2d;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin: 10px;
+            width: 30%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .ad img {
+            max-width: 100%;
+            border-bottom: 1px solid #ccc;
+        }
+        .ad h3, .ad p {
+            margin: 10px;
+        }
+        .ad a {
+            display: block;
+            text-align: center;
+            margin: 10px;
+            padding: 10px;
+            background-color: #333;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cornel Cyber </h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Featured Ads</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#email">email</a></li>
+                <li><a href="services">services</a></li>
+                <li><a href="home.html">Register</a></li>
+                <li><a href="home.html">home</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <h2>Exclusive Deals & Offers!</h2>
+    </div>
+
+    <section id="featured" class="featured-ads">
+        <div class="ad">
+            <img src="ad1.jpg" alt="Ad 1">
+            <h3>Product 1</h3>
+            <p>Get the best deal on Product 1. Limited time offer!</p>
+            <a href="#">Learn More</a>
+        </div>
+        <div class="ad">
+            <img src="ad2.jpg" alt="Ad 2">
+            <h3>Service 2</h3>
+            <p>Exclusive service packages available now.</p>
+            <a href="#">Learn More</a>
+        </div>
+        <div class="ad">
+            <img src="ad3.jpg" alt="Ad 3">
+            <h3>Product 3</h3>
+            <p>Special discounts on Product 3. Don't miss out!</p>
+            <a href="#">Learn More</a>
+        </div>
+        <!-- Add more ads as needed -->
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Cornel Cyber. All rights reserved.</p>
+    </footer>
+</body>
+</html
